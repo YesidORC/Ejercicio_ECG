@@ -13,7 +13,7 @@ class Indices:
         self.__pot_g = f
 
     def __str__(self):
-        pass
+        return "Adios mundo"
 
  #Metodos
     def verPot_D(self):
