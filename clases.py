@@ -42,3 +42,33 @@ class Indices:
         return self.__pot_g
     def asignarPot_G(self,p):
         self.__pot_g = p
+
+class Visita:
+    def __init__(self):
+        #Atributos de la clase
+        self.__fecha = datetime.datetime.now().strftime("%x")
+        self.__registro = ''
+        self.__notas = ''
+        #La visita tiene una clase indice que se inicializa vacia
+        self.__indice = Indices() # SOlo se guarda un objeto tipo Indices
+
+ # Métodos
+    def verFecha(self):
+        return self.__fecha
+    def asignarFecha(self,f):
+        self.__fecha = f
+
+    def verRegistro(self):
+        return self.__registro
+    def asignarRegistro(self,r):
+        self.__registro = r
+
+    def verNotas(self):
+        return self.__notas
+    def asignarNotas(self,n):
+        self.__notas = n
+
+    def verIndice(self):
+        return self.__indice
+    def asignarIndice(self,i):
+        self.__indice = i
