@@ -131,3 +131,28 @@ class Sistema:
 
     def cargarGuardar(self):
         pass
+
+def validar(msj):
+    while True:
+        try:
+            valor = int(input(msj))
+            break
+        except ValueError:
+            print("Ingrese un dato numérico...")
+    return valor
+
+def validarf(msj):
+    while True:
+        try:
+            valor = float(input(msj))
+            break
+        except ValueError:
+            print("Ingrese un dato numérico...")
+    return valor
+
+
+if __name__ == "__main__":
+
+    w = Paciente()
+    w.AsignarNombre("Pedro Perez")
+    print(w.verNombre())
