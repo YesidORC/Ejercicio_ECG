@@ -12,6 +12,9 @@ class Indices:
         self.__pot_b = e
         self.__pot_g = f
 
+    def __repr__(self):
+        return "Hola mundo"
+
     def __str__(self):
         return "Adios mundo"
 
