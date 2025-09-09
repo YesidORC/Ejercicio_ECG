@@ -12,6 +12,9 @@ class Indices:
         self.__pot_b = e
         self.__pot_g = f
 
+    def __str__(self):
+        pass
+
  #Metodos
     def verPot_D(self):
         return self.__pot_d
