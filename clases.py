@@ -128,3 +128,10 @@ class Sistema:
 
     def cargarGuardar(self):
         pass
+
+
+if __name__ == "__main__":
+
+    w = Paciente()
+    w.AsignarNombre("Pedro Perez")
+    print(w.verNombre())
