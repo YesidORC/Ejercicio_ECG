@@ -1,6 +1,5 @@
 from clases import *
 
-
 def main():
     sis = Sistema()
     while True:
@@ -42,3 +41,6 @@ def main():
                 sis.ingresarPac(p)
         elif valor == 2: #Edición de Paciente
             cedula = validar("Ingrese Cedula")
+
+if __name__ == "__main__":
+    main()

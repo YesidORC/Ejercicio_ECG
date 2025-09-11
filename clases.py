@@ -152,7 +152,6 @@ def validarf(msj):
 
 
 if __name__ == "__main__":
-
     w = Paciente()
     w.AsignarNombre("Pedro Perez")
     print(w.verNombre())
